@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="596666ab-174d-4e36-9ba3-b8f559356791" name="Changes" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 7
+}</component>
+  <component name="ProjectId" id="32s6dmCnjUp3vuRlEWenKlJKi3B" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Application.Bisiesto.executor": "Run",
+    "Application.Conecta4.executor": "Run",
+    "Application.Diseño.executor": "Run",
+    "Application.Estructura.executor": "Run",
+    "Application.Factura.executor": "Run",
+    "Application.Main.executor": "Run",
+    "Application.MetodoBoolean.executor": "Run",
+    "Application.Palabra.executor": "Run",
+    "Application.PiramideAsteriscos.executor": "Run",
+    "Application.PiramideBordes.executor": "Run",
+    "Application.ValorSecreto.executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "kotlin-language-version-configured": "true",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "project.structure.last.edited": "Modules",
+    "project.structure.proportion": "0.0",
+    "project.structure.side.proportion": "0.0",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
+  <component name="RunManager" selected="Application.PiramideBordes">
+    <configuration name="Bisiesto" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="EjercicioClase2.Bisiesto" />
+      <module name="untitled" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="EjercicioClase2.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="Diseño" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="Diseño" />
+      <module name="untitled" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="Palabra" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="EjercicioClase2.Palabra" />
+      <module name="untitled" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="EjercicioClase2.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="PiramideBordes" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="PiramideBordes" />
+      <module name="untitled" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="ValorSecreto" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="EjercicioClase2.ValorSecreto" />
+      <module name="untitled" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="EjercicioClase2.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Application.PiramideBordes" />
+        <item itemvalue="Application.Palabra" />
+        <item itemvalue="Application.ValorSecreto" />
+        <item itemvalue="Application.Diseño" />
+        <item itemvalue="Application.Bisiesto" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-9823dce3aa75-bf35d07a577b-intellij.indexing.shared.core-IU-252.25557.131" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="596666ab-174d-4e36-9ba3-b8f559356791" name="Changes" comment="" />
+      <created>1758197024286</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1758197024286</updated>
+      <workItem from="1758197032767" duration="2000" />
+      <workItem from="1758197045128" duration="52000" />
+      <workItem from="1758614436325" duration="614000" />
+      <workItem from="1758800552054" duration="2662000" />
+      <workItem from="1758883893531" duration="5366000" />
+      <workItem from="1759129160553" duration="5021000" />
+      <workItem from="1759214828137" duration="7832000" />
+      <workItem from="1759229669658" duration="382000" />
+      <workItem from="1759315863179" duration="120000" />
+      <workItem from="1759316029111" duration="2489000" />
+      <workItem from="1759923974179" duration="15000" />
+      <workItem from="1760093642069" duration="1123000" />
+      <workItem from="1760429198848" duration="1272000" />
+      <workItem from="1760614874106" duration="1968000" />
+      <workItem from="1760697818303" duration="5312000" />
+      <workItem from="1761031091928" duration="102000" />
+      <workItem from="1761031205114" duration="8000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>

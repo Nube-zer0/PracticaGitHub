@@ -1,0 +1,334 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="57f008f0-c23b-4bfa-874b-c93d2df54be3" name="Changes" comment="Nada Importante">
+      <change beforePath="$PROJECT_DIR$/../ActividadesDiagramaFlujo/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ActividadesDiagramaFlujo/.idea/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ActividadesDiagramaFlujo/.idea/misc.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ActividadesDiagramaFlujo/.idea/modules.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ActividadesDiagramaFlujo/ActividadesDiagramaFlujo.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ActividadesDiagramaFlujo/src/EjercicioJorgeMateo.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ActividadesDiagramaFlujo/src/EjercicioJorgeMateo2.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ActividadesDiagramaFlujo/src/Reloj.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ActividadesDiagramaFlujo/src/RelojJorge.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Curso-Java-desde-0" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../EjercicioReloj/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../EjercicioReloj/.idea/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../EjercicioReloj/.idea/misc.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../EjercicioReloj/.idea/modules.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../EjercicioReloj/EjercicioReloj.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../EjercicioReloj/src/Array/ArrayCopy.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../EjercicioReloj/src/Array/ArrayCopy2.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../EjercicioReloj/src/Array/Arrays.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../EjercicioReloj/src/Array/Busqueda.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../EjercicioReloj/src/Array/Declaracion.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../EjercicioReloj/src/Array/EdadSofia.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../EjercicioReloj/src/Array/EjercicioString.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../EjercicioReloj/src/Array/Examen.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../EjercicioReloj/src/Array/Ladrar.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../EjercicioReloj/src/Array/LetrasGrandes.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../EjercicioReloj/src/Array/Main.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../EjercicioReloj/src/Array/Matriz.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../EjercicioReloj/src/Array/MatrizFilas.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../EjercicioReloj/src/Array/MatrizIdentidad.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../EjercicioReloj/src/Array/NumerosRepetidos.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../EjercicioReloj/src/Array/PasoValorPrimitivo.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../EjercicioReloj/src/Array/Perro.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../EjercicioReloj/src/Array/Persona.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../EjercicioReloj/src/Array/PracticaProgramacionArturoJorgeMateo.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../EjercicioReloj/src/Array/Pruebas.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../EjercicioReloj/src/Array/Razas.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../EjercicioReloj/src/Array/Vectores.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../EjercicioReloj/src/Array/Viajero.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../EjercicioReloj/src/Array/mat.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../EjercicioReloj/src/Calculadora/Calculadora.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../EjercicioReloj/src/Calculadora/Simulación.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../EjercicioReloj/src/ClasesAvanzadas/A.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../EjercicioReloj/src/ClasesAvanzadas/AccesoMetodos1.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../EjercicioReloj/src/ClasesAvanzadas/Alumnos.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../EjercicioReloj/src/ClasesAvanzadas/B.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../EjercicioReloj/src/ClasesAvanzadas/C.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../EjercicioReloj/src/ClasesAvanzadas/Circunferencia.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../EjercicioReloj/src/ClasesAvanzadas/ClaseA.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../EjercicioReloj/src/ClasesAvanzadas/ClaseB.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../EjercicioReloj/src/ClasesAvanzadas/ClaseC.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../EjercicioReloj/src/ClasesAvanzadas/ClaseFinal.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../EjercicioReloj/src/ClasesAvanzadas/ClaseHijaFinal.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../EjercicioReloj/src/ClasesAvanzadas/Estudiante.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../EjercicioReloj/src/ClasesAvanzadas/Guitarra.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../EjercicioReloj/src/ClasesAvanzadas/Herencia.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../EjercicioReloj/src/ClasesAvanzadas/HerenciaSobreescritura.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../EjercicioReloj/src/ClasesAvanzadas/Instrumento.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../EjercicioReloj/src/ClasesAvanzadas/MainPersona.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../EjercicioReloj/src/ClasesAvanzadas/Persona.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../EjercicioReloj/src/ClasesAvanzadas/Pesonas.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../EjercicioReloj/src/ClasesAvanzadas/Punto.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../EjercicioReloj/src/ClasesAvanzadas/Universidad.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../EjercicioReloj/src/ClasesAvanzadas/UsoAmbas.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../EjercicioReloj/src/ClasesAvanzadas/UsoCircunferencia.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../EjercicioReloj/src/ClasesAvanzadas/UsoGuitarraInstrumento.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../EjercicioReloj/src/ClasesAvanzadas/UsoHerencia.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../EjercicioReloj/src/Examen/Examen1.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../EjercicioReloj/src/Examen/Examen2.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../EjercicioReloj/src/Final1.zip" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../EjercicioReloj/src/Final1/Dolar.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../EjercicioReloj/src/Final1/Euro.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../EjercicioReloj/src/Final1/Moneda.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../EjercicioReloj/src/Final1/UsoMoneda.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../EjercicioReloj/src/PalabraInvertida/PalabraPasada.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../EjercicioReloj/src/Piramide/Piramide.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../EjercicioReloj/src/Piramide/Piñamide.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../EjercicioReloj/src/Piramide/piramid.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../EjercicioReloj/src/Polimorfismo/Coche.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../EjercicioReloj/src/Polimorfismo/Moto.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../EjercicioReloj/src/Polimorfismo/UsoVehiculo.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../EjercicioReloj/src/Polimorfismo/Vehiculo.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../EjercicioReloj/src/Polimorfismo2/Circulo.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../EjercicioReloj/src/Polimorfismo2/Figuras.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../EjercicioReloj/src/Polimorfismo2/Rectangulo.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../EjercicioReloj/src/Polimorfismo2/UsoFiguras.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../EjercicioReloj/src/Polimorfismo3/Computadora.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../EjercicioReloj/src/Polimorfismo3/Dispositivo.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../EjercicioReloj/src/Polimorfismo3/Telefono.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../EjercicioReloj/src/Polimorfismo3/UsoDispositivos.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../EjercicioReloj/src/PrimeraParte/FactorialRecursivo.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../EjercicioReloj/src/PrimeraParte/Factorialiterativo.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../EjercicioReloj/src/PrimeraParte/PasoValorObjetos.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../EjercicioReloj/src/PrimeraParte/PasoValorPrimitivos.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../EjercicioReloj/src/PrimeraParte/Persona.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../EjercicioReloj/src/PrimeraParte/UsoPersona.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../EjercicioReloj/src/Reloj/CalendarioMes.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../EjercicioReloj/src/Reloj/Main.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../EjercicioReloj/src/Reloj/Reloj.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../EjercicioReloj/src/Reloj/Reloj2.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../EjercicioReloj/src/Repaso/Coches.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../EjercicioReloj/src/Repaso/UsoCoches.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../EjercicioReloj/src/Saludar/MenuSaludos.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../EjercicioReloj/src/Saludar/Saludos.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../EjercicioReloj/src/TablaMultiplicar/Multiplicar.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Escaner/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Escaner/.idea/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Escaner/.idea/misc.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Escaner/.idea/modules.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Escaner/Escaner.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Escaner/src/Main.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Escaner/src/bait.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Interfaces/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Interfaces/.idea/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Interfaces/.idea/misc.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Interfaces/.idea/modules.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Interfaces/Interfaces.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Interfaces/src/EjerciciosRepasoInterfaces/Bicicleta.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Interfaces/src/EjerciciosRepasoInterfaces/Calculadora.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Interfaces/src/EjerciciosRepasoInterfaces/Circulo.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Interfaces/src/EjerciciosRepasoInterfaces/Coche.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Interfaces/src/EjerciciosRepasoInterfaces/Cuadrado.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Interfaces/src/EjerciciosRepasoInterfaces/FiguraGeometrica.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Interfaces/src/EjerciciosRepasoInterfaces/InterfazVehiculo.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Interfaces/src/EjerciciosRepasoInterfaces/Notificacion.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Interfaces/src/EjerciciosRepasoInterfaces/NotificacionEmail.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Interfaces/src/EjerciciosRepasoInterfaces/NotificacionSMS.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Interfaces/src/EjerciciosRepasoInterfaces/NotificacionTelefonica.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Interfaces/src/EjerciciosRepasoInterfaces/OperacionesMatematicas.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Interfaces/src/EjerciciosRepasoInterfaces/UsoCalculadora.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Interfaces/src/EjerciciosRepasoInterfaces/UsoFiguraGeometrica.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Interfaces/src/EjerciciosRepasoInterfaces/UsoNotificacion.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Interfaces/src/EjerciciosRepasoInterfaces/UsoVehiculo.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Interfaces/src/Interfaces/Coches.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Interfaces/src/Interfaces/IPito.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Interfaces/src/Interfaces/IVolante.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Interfaces/src/InterfacesPrivadas/ClaseJDK8.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Interfaces/src/InterfacesPrivadas/InterfazJDK8.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Interfaces/src/InterfacesPrivadas/InterfazJDK9.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Interfaces/src/Main.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Interfaces/src/Polimorfismo/Aereo.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Interfaces/src/Polimorfismo/MedioTransporte.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Interfaces/src/SimulacionCuentaBancaria/Cuenta.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Interfaces/src/SimulacionCuentaBancaria/CuentaBancaria.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Interfaces/src/SimulacionCuentaBancaria/CuentaBancariaPreferente.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Interfaces/src/SimulacionCuentaBancaria/UsoCuentas.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../JUnix_Clase/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../JUnix_Clase/.idea/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../JUnix_Clase/.idea/encodings.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../JUnix_Clase/.idea/misc.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../JUnix_Clase/pom.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../JUnix_Clase/src/main/java/Calculadora.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../JUnix_Clase/src/main/java/Numero.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../JUnix_Clase/src/main/java/Palindromo.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../JUnix_Clase/src/main/java/Texto.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../JUnix_Clase/src/main/java/org/example/Main.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../JUnix_Clase/src/test/java/TestPalindromo.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../JUnix_Clase/src/test/java/TestTexto.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../JUnix_Clase/src/test/java/Test_Calculadora.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../JUnix_Clase/src/test/java/Test_Numero.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/modules.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/PracticaGitHub.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/Main.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/ProyectoPractica.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ProbarGit/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ProbarGit/.idea/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ProbarGit/.idea/misc.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ProbarGit/.idea/modules.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ProbarGit/.idea/vcs.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ProbarGit/ProbarGit.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ProbarGit/src/Main.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ProbarGit/src/Probando.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Proyecto Jorge/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Proyecto Jorge/.idea/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Proyecto Jorge/.idea/misc.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Proyecto Jorge/.idea/modules.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Proyecto Jorge/ProyectoJorge.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Proyecto Jorge/src/Main.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ProyectoJorge/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ProyectoJorge/.idea/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ProyectoJorge/.idea/misc.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ProyectoJorge/.idea/modules.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ProyectoJorge/proyectoJorge.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ProyectoJorge/src/Main.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ProyectosProgramacion/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ProyectosProgramacion/.idea/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ProyectosProgramacion/.idea/misc.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ProyectosProgramacion/.idea/modules.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ProyectosProgramacion/ProyectosProgramacion.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ProyectosProgramacion/src/Holamundo.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ProyectosProgramacion/src/Main.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ProyectosProgramacion/src/a/b/ClaseA.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ProyectosProgramacion/src/a/b/ClaseB.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ProyectosProgramacion/src/a/b/Main.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ProyectosProgramacion/src/c/ClaseC.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ProyectosProgramacion/src/prueba.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Tema7/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Tema7/.idea/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Tema7/.idea/misc.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Tema7/.idea/modules.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Tema7/Tema7.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Tema7/src/ExcepcionePractica/Ejercicio1/CantidadIncorrecta.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Tema7/src/ExcepcionePractica/Ejercicio1/Cuenta.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Tema7/src/ExcepcionePractica/Ejercicio1/UsoCuenta.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Tema7/src/ExcepcionePractica/Ejercicio2/EdadIncorrecta.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Tema7/src/ExcepcionePractica/Ejercicio2/Persona.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Tema7/src/ExcepcionePractica/Ejercicio2/Sexo_Incorrecto.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Tema7/src/ExcepcionePractica/Ejercicio2/uso_dos.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Tema7/src/ExcepcionePractica/Ejercicio3/Array.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Tema7/src/ExcepcionePractica/Ejercicio3/ArrayIndesOutOfBoundsException.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Tema7/src/ExcepcionePractica/Ejercicio3/MainArray.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Tema7/src/Excepciones/EdadIncorrecta.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Tema7/src/Excepciones/Excepcion.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Tema7/src/Excepciones/Persona.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Tema7/src/Excepciones/UsoPersona.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Tema7/src/Main.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../clases/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../clases/.idea/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../clases/.idea/misc.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../clases/.idea/modules.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../clases/clases.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../clases/src/Main.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../untitled/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../untitled/.idea/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../untitled/.idea/misc.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../untitled/.idea/modules.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../untitled/src/Conecta4.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../untitled/src/Diseño.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../untitled/src/EjercicioClase2/Bisiesto.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../untitled/src/EjercicioClase2/MetodoBoolean.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../untitled/src/EjercicioClase2/Palabra.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../untitled/src/EjercicioClase2/ValorSecreto.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../untitled/src/Estructura.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../untitled/src/Factura.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../untitled/src/Main.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../untitled/src/PiramideAsteriscos.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../untitled/src/PiramideBordes.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../untitled/untitled.iml" beforeDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/.." />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;Nube-zer0&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/Nube-zer0/DamRepositorio&quot;,
+    &quot;accountId&quot;: &quot;d588ef98-5daa-4ab4-85e2-46d6c85ee1f4&quot;
+  }
+}</component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 2
+}</component>
+  <component name="ProjectId" id="396inDzSy5ykYhqM1JKleZ59MqY" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;onboarding.tips.debug.path&quot;: &quot;C:/Users/JorgeMateoC/IdeaProjects/PracticaGitHub/src/Main.java&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;org.jetbrains.plugins.github.ui.GithubSettingsConfigurable&quot;
+  }
+}</component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-9823dce3aa75-bf35d07a577b-intellij.indexing.shared.core-IU-252.25557.131" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="57f008f0-c23b-4bfa-874b-c93d2df54be3" name="Changes" comment="" />
+      <created>1770023087506</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1770023087506</updated>
+    </task>
+    <task id="LOCAL-00001" summary="Pronto haré una captura">
+      <option name="closed" value="true" />
+      <created>1770023286493</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1770023286493</updated>
+    </task>
+    <task id="LOCAL-00002" summary="Nada Importante">
+      <option name="closed" value="true" />
+      <created>1770023326615</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1770023326615</updated>
+    </task>
+    <option name="localTasksCounter" value="3" />
+    <servers />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="Pronto haré una captura" />
+    <MESSAGE value="Nada Importante" />
+    <option name="LAST_COMMIT_MESSAGE" value="Nada Importante" />
+  </component>
+</project>
